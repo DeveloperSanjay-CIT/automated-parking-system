@@ -1,0 +1,9 @@
+# Compiled binaries
+*.exe
+*.out
+*.o
+parking_system
+
+# Generated runtime files
+daily_report.txt
+parking_log.txt
